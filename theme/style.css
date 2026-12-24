@@ -68,7 +68,8 @@ html .VPNavBar.VPNavBar {
   background: var(--uilo-color-bg-surface);
 }
 
-html .VPNavBar .container {
+html .VPNavBar > .wrapper > .container {
+  box-sizing: border-box;
   max-width: calc(1376 * var(--uilo-unit));
   height: var(--vp-nav-height);
   padding: 0 var(--uilo-space-8);
@@ -78,26 +79,41 @@ html .VPNavBar.has-sidebar .divider.divider {
   padding-left: 0;
 }
 
-html .VPNavBar .container > .title.title {
+html .VPNavBar > .wrapper > .container > .title.title {
   position: static;
+  flex: 0 1 auto;
+  min-width: 0;
   width: auto;
   height: var(--vp-nav-height);
   padding: 0;
   background: transparent;
 }
 
+html .VPNavBarTitle {
+  min-width: 0;
+  max-width: 100%;
+}
+
+html .VPNavBarTitle .title > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
 html .VPNavBarTitle.has-sidebar .title.title {
   border-bottom-color: transparent;
 }
 
-html .VPNavBar .container > .content.content {
+html .VPNavBar > .wrapper > .container > .content.content {
+  min-width: 0;
   padding-left: var(--uilo-space-4);
   padding-right: 0;
 }
 
 html .VPNavBar .content-body {
-  justify-content: flex-start;
+  justify-content: flex-end;
   align-items: center;
+  min-width: 0;
   height: var(--vp-nav-height);
 }
 
@@ -190,6 +206,53 @@ html body .VPSidebar.VPSidebar {
     top: var(--vp-nav-height);
     width: var(--vp-sidebar-width);
     padding: 0 var(--uilo-space-8) var(--uilo-size-96);
+  }
+}
+
+@media (max-width: 767px) {
+  html .VPNavBar .wrapper {
+    padding: 0;
+  }
+
+  html .VPNavBar > .wrapper > .container {
+    gap: var(--uilo-space-2);
+    padding: 0 var(--uilo-space-4);
+  }
+
+  html .VPNavBar > .wrapper > .container > .content.content {
+    padding-left: 0;
+  }
+
+  html .VPNavBar .content-body {
+    column-gap: var(--uilo-space-1);
+  }
+
+  html .VPNavBar .content-body > .menu {
+    margin-left: 0;
+  }
+
+  html .VPNavBar .VPNavBarSearch .DocSearch-Button {
+    width: var(--uilo-size-40);
+    padding: 0;
+    justify-content: center;
+  }
+
+  html .VPNavBar .VPNavBarSearch .DocSearch-Search-Icon {
+    margin-right: 0;
+  }
+
+  html .VPNavBar .VPNavBarSearch .DocSearch-Button-Placeholder,
+  html .VPNavBar .VPNavBarSearch .DocSearch-Button-Keys {
+    display: none;
+  }
+
+  html .VPNavScreen {
+    padding: 0 var(--uilo-space-4);
+  }
+
+  html .VPNavScreen .container {
+    max-width: none;
+    padding: var(--uilo-space-4) 0 var(--uilo-space-12);
   }
 }
 

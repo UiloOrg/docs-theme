@@ -16,6 +16,10 @@
       "types": "./config.d.mts",
       "import": "./config.mjs"
     },
+    "./brand": {
+      "types": "./brand.d.mts",
+      "import": "./brand.mjs"
+    },
     "./locale-path": {
       "types": "./locale-path.d.mts",
       "import": "./locale-path.mjs"
@@ -29,6 +33,8 @@
     "./theme/style.css": "./theme/style.css"
   },
   "files": [
+    "brand.d.mts",
+    "brand.mjs",
     "config.d.mts",
     "config.mjs",
     "locale-path.d.mts",

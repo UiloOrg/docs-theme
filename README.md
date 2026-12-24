@@ -43,7 +43,10 @@ export default SharedTheme;
 
 ## Shared capabilities
 
-- [`defineDocsSiteConfig`](https://uiloorg.github.io/cli/packages/config#definedocssiteconfig): wraps the [`@uilo/config/docs-site`](https://uiloorg.github.io/cli/packages/config) factory with default table and link plugins.
+- [`defineDocsSiteConfig`](https://uiloorg.github.io/cli/packages/config#definedocssiteconfig): wraps the [`@uilo/config/docs-site`](https://uiloorg.github.io/cli/packages/config) factory with default table and link plugins and injects site-specific logo / favicon assets.
+- `docsSiteBrand` / `docsSiteLogoUrl`: unified-style light / dark logos and favicons for root / cli / kit / runtime / platform; sites can override `logo` / `favicon` and do not need to maintain public assets themselves.
+- Shared desktop and mobile header layout, touch navigation, search entry and narrow-screen adaptations; sites do not duplicate navbar overrides.
+- In dev, ecosystem links use the local LAN IPv4 by default (override with `UILO_DOCS_HOST`); unfinished sites with `listed: false` are omitted from the site switcher.
 - `DocLink` / `TypeText`: external documentation references and cross-page type links.
 - `DocTable` / `ContentTable`: shared table foundation on `@uilo/kit-table` `UTable` with consistent cells, type links and narrow-screen behavior.
 - `FunctionTable` / `ValueTable` / `TypesTable` / `ClassTable` / `PropsTable`: API tables rendered through `DocTable`.
