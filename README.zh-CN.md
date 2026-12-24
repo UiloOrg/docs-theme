@@ -7,7 +7,6 @@
 **何时使用**：创建或统一 Uilo 文档站的视觉、布局与通用文档组件时使用。
 
 - 分类：文档工具链
-- 起始版本：0.1.0
 - 仓库：[UiloOrg/docs-theme](https://github.com/UiloOrg/docs-theme)
 - 文档：[uiloorg.github.io/cli/zh-CN/packages/docs-theme](https://uiloorg.github.io/cli/zh-CN/packages/docs-theme)
 

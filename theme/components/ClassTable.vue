@@ -30,7 +30,6 @@ const props = defineProps<{
     descriptionEn?: string;
     deprecated?: string;
     deprecatedEn?: string;
-    since?: string;
     params?: ClassParam[];
     members?: ClassMember[];
   }[];
@@ -50,7 +49,6 @@ const labels = computed(() =>
         members: 'Members',
         member: 'Member',
         deprecated: 'Deprecated',
-        since: 'Since',
       }
     : {
         params: '参数',
@@ -61,7 +59,6 @@ const labels = computed(() =>
         members: '成员',
         member: '成员',
         deprecated: '已废弃',
-        since: '始于',
       },
 );
 
@@ -116,10 +113,6 @@ const classes = computed(() => props.classes ?? []);
         <strong>{{ labels.deprecated }}</strong
         >：{{ plainText(deprecatedOf(item)) }}
       </p>
-      <p v-if="item.since" class="class-api__since">
-        <strong>{{ labels.since }}</strong
-        >：{{ item.since }}
-      </p>
       <template v-if="item.params?.length">
         <h5>{{ labels.params }}</h5>
         <DocTable :columns="paramColumns" :rows="paramRowsOf(item)" :type-links="typeLinks" />
@@ -160,11 +153,6 @@ const classes = computed(() => props.classes ?? []);
 .class-api__deprecated {
   margin: 0 0 var(--uilo-space-2);
   color: var(--uilo-color-state-danger);
-}
-
-.class-api__since {
-  margin: 0 0 var(--uilo-space-2);
-  color: var(--uilo-color-text-secondary);
 }
 
 .class-api h5 {

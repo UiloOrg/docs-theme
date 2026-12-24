@@ -7,7 +7,6 @@ Shared VitePress theme with base styles, table components and the Markdown table
 **When to use**：Use when creating or aligning the look, layout and shared components of Uilo docs sites.
 
 - Category: Docs Toolchain
-- Since: 0.1.0
 - Repository: [UiloOrg/docs-theme](https://github.com/UiloOrg/docs-theme)
 - Documentation: [uiloorg.github.io/cli/packages/docs-theme](https://uiloorg.github.io/cli/packages/docs-theme)
 
