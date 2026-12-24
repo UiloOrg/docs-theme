@@ -16,12 +16,12 @@
 }
 
 :root {
-  --uilo-docs-border: var(--vp-c-divider);
-  --uilo-docs-muted: var(--vp-c-text-2);
+  --uilo-press-border: var(--vp-c-divider);
+  --uilo-press-muted: var(--vp-c-text-2);
 }
 
 .doc-muted {
-  color: var(--uilo-docs-muted);
+  color: var(--uilo-press-muted);
 }
 
 .doc-link {
