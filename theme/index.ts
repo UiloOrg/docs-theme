@@ -10,6 +10,7 @@ import PropsTable from './components/PropsTable.vue';
 import TypeText from './components/TypeText.vue';
 import TypesTable from './components/TypesTable.vue';
 import ValueTable from './components/ValueTable.vue';
+import { setupDocsDevLinkRewrite } from './dev-links.mjs';
 import './style.css';
 
 import type { App } from 'vue';
@@ -53,6 +54,7 @@ const theme = {
   extends: DefaultTheme,
   enhanceApp({ app }: { app: App }) {
     registerDocsComponents(app);
+    if (import.meta.env.DEV) setupDocsDevLinkRewrite();
   },
 };
 

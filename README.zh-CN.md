@@ -46,7 +46,7 @@ export default SharedTheme;
 - [`defineDocsSiteConfig`](https://uiloorg.github.io/cli/zh-CN/packages/config#definedocssiteconfig)：在 [`@uilo/config/docs-site`](https://uiloorg.github.io/cli/zh-CN/packages/config) 工厂之上默认接入表格与语言前缀插件，并注入站点定制 Logo / favicon。
 - `docsSiteBrand` / `docsSiteLogoUrl`：统一风格的 root / cli / kit / runtime / platform 定制 Logo（浅色 / 深色）与 favicon；站点可用 `logo` / `favicon` 显式覆盖，无需各自维护 public 资源。
 - 共享 Header 桌面与移动端布局、触屏导航、搜索入口和窄屏适配，站点不重复写导航栏覆写样式。
-- 开发模式的生态系统链接默认使用本机局域网 IPv4（可用 `UILO_DOCS_HOST` 覆盖）；`listed: false` 的未完成站点不进入站点切换器。
+- 开发模式的生态系统链接按页面当前访问主机名重写（支持 `localhost`、局域网 IP 与 IPv6，无需重启服务）；`listed: false` 的未完成站点不进入站点切换器。
 - `DocLink` / `TypeText`：外链文档引用与跨页类型链接。
 - `DocTable` / `ContentTable`：统一表格基座（基于 `@uilo/kit-table` 的 `UTable`），单元格渲染、类型链接与窄屏适配一致。
 - `FunctionTable` / `ValueTable` / `TypesTable` / `ClassTable` / `PropsTable`：基于 `DocTable` 的 API 表格。
