@@ -4,7 +4,7 @@ English | [简体中文](https://github.com/UiloOrg/docs-theme/blob/main/README.
 
 Shared VitePress theme with base styles, table components and the Markdown table plugin.
 
-**When to use**：Use when creating or aligning the look, layout and shared components of Uilo docs sites.
+**When to use**: Use when creating or aligning the look, layout and shared components of Uilo docs sites.
 
 - Category: Docs Toolchain
 - Repository: [UiloOrg/docs-theme](https://github.com/UiloOrg/docs-theme)

@@ -9,20 +9,20 @@ importers:
   .:
     dependencies:
       '@uilo/config':
-        specifier: ^0.2.21
-        version: 0.2.21(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
+        specifier: ^1.0.0
+        version: 1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
       '@uilo/kit-clipboard':
-        specifier: ^0.1.3
-        version: 0.1.3(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
+        specifier: ^1.0.0
+        version: 1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
       '@uilo/kit-icon':
-        specifier: ^0.2.2
-        version: 0.2.2(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)(vue@3.5.48(typescript@6.0.3))
+        specifier: ^1.0.0
+        version: 1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)(vue@3.5.48(typescript@6.0.3))
       '@uilo/kit-table':
-        specifier: ^0.2.2
-        version: 0.2.2(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)(vue@3.5.48(typescript@6.0.3))
+        specifier: ^1.0.0
+        version: 1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)(vue@3.5.48(typescript@6.0.3))
       '@uilo/kit-tokens':
-        specifier: ^0.1.4
-        version: 0.1.4(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
+        specifier: ^1.0.0
+        version: 1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
       shiki:
         specifier: ^2.5.0
         version: 2.5.0
@@ -31,17 +31,17 @@ importers:
         version: 3.5.48(typescript@6.0.3)
     devDependencies:
       '@uilo/cli-agents-md':
-        specifier: ^0.4.3
-        version: 0.4.3(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
+        specifier: ^1.0.0
+        version: 1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
       '@uilo/cli-ci':
-        specifier: ^0.1.0
-        version: 0.1.0
+        specifier: ^1.0.0
+        version: 1.0.0
       eslint:
         specifier: ^9.17.0
         version: 9.39.5
       prettier:
         specifier: ^3.9.10
-        version: 3.9.10
+        version: 3.10.3
       vitepress:
         specifier: ^1.6.4
         version: 1.6.4(@algolia/client-search@5.68.0)(postcss@8.5.35)(search-insights@2.17.3)(typescript@6.0.3)
@@ -141,28 +141,24 @@ packages:
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
-    libc: [glibc]
 
   '@ast-grep/napi-linux-arm64-musl@0.36.3':
     resolution: {integrity: sha512-2XRmNYuovZu0Pa4J3or4PKMkQZnXXfpVcCrPwWB/2ytX7XUo+TWLgYE8rPVnJOyw5zujkveFb0XUrro9mQgLzw==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
-    libc: [musl]
 
   '@ast-grep/napi-linux-x64-gnu@0.36.3':
     resolution: {integrity: sha512-mTwPRbBi1feGqR2b5TWC5gkEDeRi8wfk4euF5sKNihfMGHj6pdfINHQ3QvLVO4C7z0r/wgWLAvditFA0b997dg==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
-    libc: [glibc]
 
   '@ast-grep/napi-linux-x64-musl@0.36.3':
     resolution: {integrity: sha512-tMGPrT+zuZzJK6n1cD1kOii7HYZE9gUXjwtVNE/uZqXEaWP6lmkfoTMbLjnxEe74VQbmaoDGh1/cjrDBnqC6Uw==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
-    libc: [musl]
 
   '@ast-grep/napi-win32-arm64-msvc@0.36.3':
     resolution: {integrity: sha512-7pFyr9+dyV+4cBJJ1I57gg6PDXP3GBQeVAsEEitzEruxx4Hb4cyNro54gGtlsS+6ty+N0t004tPQxYO2VrsPIg==}
@@ -491,8 +487,8 @@ packages:
   '@iconify/types@2.0.0':
     resolution: {integrity: sha512-+wluvCrRhXrhyOmRDJ3q8mux9JkKy5SJ/v8ol2tu4FVjyYvtEzkc/3pK15ET6RKg4b4w4BmTk1+gsCUhf21Ykg==}
 
-  '@isaacs/nonrecursive-glob-match@1.1.9':
-    resolution: {integrity: sha512-uXuV6TxU6czn7KUFnzIMwFCv4WJjOQWFViuBHIagewb5IVG4wvziEE6PIecZ68onEFrvfIRFoI1CqsQrKnC3tA==}
+  '@isaacs/nonrecursive-glob-match@1.1.11':
+    resolution: {integrity: sha512-sOusAQgGncjOTVw+B4F9fZOiyW4Azu+iMCg7zGOSCCUE6G3NgYL7FITkl2vb1sKbSTbZq+7vbd9OYqcGi4ls2g==}
 
   '@jridgewell/resolve-uri@3.1.3':
     resolution: {integrity: sha512-lhTtjtoEArWBjismtfS761S9Hlyn+nIZqOZVYoZ1Xn82PMNMVnk+jj/NhC4fAXGTs7ydONcJiR5vyQBTMDu27g==}
@@ -569,79 +565,66 @@ packages:
     resolution: {integrity: sha512-b3Ac6ceH7MONNLygO0hFACEfm+t4hfquu3Qo9i+Bq34l0Gg1zffBdcut639wx4UhISLnzr+wAN3BmmsWSJcYXw==}
     cpu: [arm]
     os: [linux]
-    libc: [glibc]
 
   '@rollup/rollup-linux-arm-musleabihf@4.71.1':
     resolution: {integrity: sha512-ehe7bdOI3lF+t0A1MBfKmfJeB1MsA/+iu7NIGwijFRxfXHD018sfnpTSczhlejfeD5gor40jmgxveBdoaXxL4w==}
     cpu: [arm]
     os: [linux]
-    libc: [musl]
 
   '@rollup/rollup-linux-arm64-gnu@4.71.1':
     resolution: {integrity: sha512-6Iwen4xKerrzWHUwwyxIERx8YiPce3KXD0buLNrhyx+ErEFBXS7B/c3sMA5q6C2LBy+Qh3G7SgN7wbWgN5QiOQ==}
     cpu: [arm64]
     os: [linux]
-    libc: [glibc]
 
   '@rollup/rollup-linux-arm64-musl@4.71.1':
     resolution: {integrity: sha512-NA+pAfbiFwYlME7qE/BHKWht7/y3wCxpkwSmiJ5OW2+Ofux2hY0smWbSye42Dby8CggXHIDzghUfcI3cvjtSbg==}
     cpu: [arm64]
     os: [linux]
-    libc: [musl]
 
   '@rollup/rollup-linux-loong64-gnu@4.71.1':
     resolution: {integrity: sha512-uJxkfNn9TprNzxdvn1E/0oaYzpAkeu9EfIGK6wsAiZj13Xc0neV3/pyBfGkXfF/Ay+le7qBjfhSMVk/V15X9Xw==}
     cpu: [loong64]
     os: [linux]
-    libc: [glibc]
 
   '@rollup/rollup-linux-loong64-musl@4.71.1':
     resolution: {integrity: sha512-Tzs+MKtKCwKcHLw1Sd3iRJxK3Lb2dqjbkhA2BPvTjph/UvRBhUwqOjo3hzLxT7j2gh87f1G72JGP0kD6x4KH6w==}
     cpu: [loong64]
     os: [linux]
-    libc: [musl]
 
   '@rollup/rollup-linux-ppc64-gnu@4.71.1':
     resolution: {integrity: sha512-b8RrQWKF917qd6tiViqEiIJcEEKHKEoHhaErAwgCdyifYRmAZLG/FWyYGyTas0h6Q1lrU1OuSXqQLL1AzY544g==}
     cpu: [ppc64]
     os: [linux]
-    libc: [glibc]
 
   '@rollup/rollup-linux-ppc64-musl@4.71.1':
     resolution: {integrity: sha512-VVndaQZhb1ZSOuh/GeHqyRVJJ+ThYkLfY+drKgOuN6cMo1HTBcbLp5o5QiOXcIA87OpcHqqSLJjhOwKXaDSPVw==}
     cpu: [ppc64]
     os: [linux]
-    libc: [musl]
 
   '@rollup/rollup-linux-riscv64-gnu@4.71.1':
     resolution: {integrity: sha512-LehnrnI6x2L3afZPZltECU5TBDLR8SDqJ9HcgC2C9dsdDUZsaQUhcMiihSt0c13NLSmhStgA7ENT/jn1nMG8Kw==}
     cpu: [riscv64]
     os: [linux]
-    libc: [glibc]
 
   '@rollup/rollup-linux-riscv64-musl@4.71.1':
     resolution: {integrity: sha512-20fj2AMKQkY20lD4aS12UndiHHAoruJLRPzeGWAOjXWC7OAMNpXkC3Q1bX9vc2KaoHY7z9URHY0lahp5PEGBTg==}
     cpu: [riscv64]
     os: [linux]
-    libc: [musl]
 
   '@rollup/rollup-linux-s390x-gnu@4.71.1':
     resolution: {integrity: sha512-HyuWTKxamkXkIsl3tubGd+lrxr3popiJ3v96hYBCHLPTbwGymjVD4d/TC5I6K61R9nxX74L92heFu0lub0s6uA==}
     cpu: [s390x]
     os: [linux]
-    libc: [glibc]
 
   '@rollup/rollup-linux-x64-gnu@4.71.1':
     resolution: {integrity: sha512-fY3Xg/5OXMbBVGsVkXfHE5qrVeKOFX02+VXhrU0mYXO2583c4cXYaXYpFLuhNFmuXt2xjff074Vwptb3SrojVg==}
     cpu: [x64]
     os: [linux]
-    libc: [glibc]
 
   '@rollup/rollup-linux-x64-musl@4.71.1':
     resolution: {integrity: sha512-XnU6zgMUGg/Wz17ByU7nvBv2ZZ+ckf4dbjlNHf6VoQGOq/B3/w27KOCE9tAHNdnmV79YnfNpxQc1f8bq34k3Ow==}
     cpu: [x64]
     os: [linux]
-    libc: [musl]
 
   '@rollup/rollup-openbsd-x64@4.71.1':
     resolution: {integrity: sha512-zXNu7ZFZpjvGblDH2urAm9Ued6wgY7lULgJ6iQQXljIuT96MkR7aouORtKhq873VWoNwzEMfIA3l2aD9fKSJPQ==}
@@ -799,22 +782,22 @@ packages:
     resolution: {integrity: sha512-e9PamQeZQ8a69fJwJ4jX18GIGFUgnax2uKBVWJlXznN7wJI8crevWDo3hKIDE5Yw9MAwlb7ICG/uV3DAq4EfsQ==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@uilo/cli-agents-md@0.4.3':
-    resolution: {integrity: sha512-68ZSiXzvBLNl4lVf7l/WEro92Qps1L9wGBosrwyfPv17SpjA+kOKC6soJGQwPjWtQDyBVPVEcLeJssPw6DNk4Q==, tarball: http://127.0.0.1:4873/@uilo/cli-agents-md/-/cli-agents-md-0.4.3.tgz}
+  '@uilo/cli-agents-md@1.0.0':
+    resolution: {integrity: sha512-7l2G7Zm+DIeSsDODzwExTgd3D0SwWcaMF6xF1KG3XAN5DYCX7riBoq/ERO80tniNh8ofLM9Aw6C9FlIa8r73iQ==}
     engines: {node: '>=24'}
     hasBin: true
 
-  '@uilo/cli-ci@0.1.0':
-    resolution: {integrity: sha512-iTPtjEd3wsRVz4SZqG5i4//CIugokymgbvjOBrRuITQ260PmUOB2D6KnIXI9ru8B3i/0LCBhiT/JeYcdYEo/KQ==, tarball: http://127.0.0.1:4873/@uilo/cli-ci/-/cli-ci-0.1.0.tgz}
+  '@uilo/cli-ci@1.0.0':
+    resolution: {integrity: sha512-fhZY0m9ymvtc9v9EtmferpI9aXRBNhYZsenVY0uozrm/2zLEDK8VDGGsp2tafez0KUFq5ZIXvLUQQ6MLq21jyQ==}
     engines: {node: '>=24'}
     hasBin: true
 
-  '@uilo/cli-i18n@0.1.0':
-    resolution: {integrity: sha512-Y2CHULVf7s1xwfdWK2AOJIblSyfpZlph4rti305CLVXS6GwH07sd/6P8WMkI7n0kTR++JuDe6zWgL1rre9NpGA==, tarball: http://127.0.0.1:4873/@uilo/cli-i18n/-/cli-i18n-0.1.0.tgz}
+  '@uilo/cli-i18n@1.0.0':
+    resolution: {integrity: sha512-MkaoNT/nSEk5zwwZ0uNxM8Ifn0IKprWjeHeLNhcm23D40QrYMxd0fwXyOwdY3eJsFBrKJ5WKp6JewJMAl4DmKg==}
     engines: {node: '>=24'}
 
-  '@uilo/config@0.2.21':
-    resolution: {integrity: sha512-n3QgwO5sRc2HDvChLiTilEhVH+LJgOzqi6fJSZX5qdYK+g4C4NGgJT21CcbmBzvI+jOv+aNPAhP5ufrOYdqHxA==, tarball: http://127.0.0.1:4873/@uilo/config/-/config-0.2.21.tgz}
+  '@uilo/config@1.0.0':
+    resolution: {integrity: sha512-ZDMAbJeRzMdcfu2oaoukNET3H3oNJnHkp108IBkdWhsZtkEAeVIIWBCs1I0DmlL09KXtyq1y5twA4ZadrVEpeg==}
     engines: {node: '>=24'}
     peerDependencies:
       '@playwright/test': ^1.49.1
@@ -822,59 +805,59 @@ packages:
       vite: ^6.0.5
       vitest: ^2.1.8
 
-  '@uilo/i18n@0.1.5':
-    resolution: {integrity: sha512-ykIKNGvKPPkmlwARMEDfIoTPGaX1urD/547Gy2kKekHoIOvwLmypQSJCY+7Mx9os6hNh63WsqE7+aVrI70ZryA==, tarball: http://127.0.0.1:4873/@uilo/i18n/-/i18n-0.1.5.tgz}
+  '@uilo/i18n@1.0.0':
+    resolution: {integrity: sha512-gY/2cywS4dV3dIcpoj9g2cI9Hu79JBU+u9nD0/nzrJb3TOJxo+5cPYksjSpAU2vt1+G3YkPDKUs7lpgf4XM8gA==}
     engines: {node: '>=24'}
     hasBin: true
 
-  '@uilo/kit-checkbox@0.2.2':
-    resolution: {integrity: sha512-eqttX+SScw23HFyJMx2sskVbc8SXg6ILrHVyvCgRdF3k/eeqOyq0YypUKg2p5sRUm7kv4dlsjvZjr+UJwh4YSg==, tarball: http://127.0.0.1:4873/@uilo/kit-checkbox/-/kit-checkbox-0.2.2.tgz}
+  '@uilo/kit-checkbox@1.0.0':
+    resolution: {integrity: sha512-PYZmyeBftxGfv7nKMF0QvheshV9fSFoStTJJQcMj4JLHCqOQXc9LueUms5T2A2lJ6zo1HaicCN50kG2ck3tUnQ==}
     engines: {node: '>=24'}
     peerDependencies:
       vue: ^3.5.0
 
-  '@uilo/kit-clipboard@0.1.3':
-    resolution: {integrity: sha512-eAJywY5aUPm6lRZHf3pfjpWxmqgOb28z3XHYI1cgTsyaEzXgQ0RRLDpBHG18sj8IUkppqKWAcyxcOVjd2BBt3w==, tarball: http://127.0.0.1:4873/@uilo/kit-clipboard/-/kit-clipboard-0.1.3.tgz}
+  '@uilo/kit-clipboard@1.0.0':
+    resolution: {integrity: sha512-7UVtUGISGY9gYQ7I5V7ETPcHbHJgyMs1SdtOg0rUZZPCQ3Gzso0Tz/1MN0Zq5uoZ40cV8GTHGjM4BC0AXNmTJA==}
     engines: {node: '>=24'}
 
-  '@uilo/kit-config@0.1.4':
-    resolution: {integrity: sha512-zDFq+ymoWAp/FYHlkJpEV4/dPfp7ACjLYIwfCDcFE8r9ArNoflvdIMsbZzTWnv3tif9lSrLbVuaTgMAqU3Yj+g==, tarball: http://127.0.0.1:4873/@uilo/kit-config/-/kit-config-0.1.4.tgz}
-    engines: {node: '>=24'}
-    peerDependencies:
-      vue: ^3.5.0
-
-  '@uilo/kit-icon@0.2.2':
-    resolution: {integrity: sha512-eyfeynxLy87Wjps3TA2cE/mdlL12vNPBRktAz1DLCKxPVoXAkDV87AuXt46XFqIq+NfYD2CukXnCX/Ui4BdJ1A==, tarball: http://127.0.0.1:4873/@uilo/kit-icon/-/kit-icon-0.2.2.tgz}
+  '@uilo/kit-config@1.0.0':
+    resolution: {integrity: sha512-jab0D9UGibnn2pLtUvtb6tX+ZNsNw1/aU87gHUJCkEWnMFp9FHDgVj2qOAj62yQFRam1uv5XSvaeLq9sZZETJg==}
     engines: {node: '>=24'}
     peerDependencies:
       vue: ^3.5.0
 
-  '@uilo/kit-overlay@0.1.3':
-    resolution: {integrity: sha512-wp2G5ViP/qtcpaDuUWPYjCjr5VbQ2jRg6Yy/W2MEh1V/IOIhRwYOu2/AIBLg1uMrZmxVlJHcocd+zD8RyB61qQ==, tarball: http://127.0.0.1:4873/@uilo/kit-overlay/-/kit-overlay-0.1.3.tgz}
+  '@uilo/kit-icon@1.0.0':
+    resolution: {integrity: sha512-t8HxI2ggWhd3laQjnqTc4gYAGJUyykw9ZYVq7gx0crz9u4DBoN6st4FYBZni/+ocnCIp5CmqKRWB1PxomdbhwQ==}
     engines: {node: '>=24'}
     peerDependencies:
       vue: ^3.5.0
 
-  '@uilo/kit-style@0.1.2':
-    resolution: {integrity: sha512-83C7UGGLGj9KC45nCtf+ftdsoE8Bm3A441MP02tctXbS8L0Cw9YcVcyzm3bwdwjqcabum9+T0ikrPH6AbVt0hw==, tarball: http://127.0.0.1:4873/@uilo/kit-style/-/kit-style-0.1.2.tgz}
-    engines: {node: '>=24'}
-
-  '@uilo/kit-table@0.2.2':
-    resolution: {integrity: sha512-iZNN7tr4gTIKj58or9Y4o02+f8OeuwV322jxM/D+1BZlAU5G7LgNTjijL0c4e/sDTTTBbLKNzOjGk7Lhp+aTSA==, tarball: http://127.0.0.1:4873/@uilo/kit-table/-/kit-table-0.2.2.tgz}
+  '@uilo/kit-overlay@1.0.0':
+    resolution: {integrity: sha512-CdBKMCM16CScXortBQQIHnai5mhqRyWGABJMkBpbXA0zRLZxuHfouqJp/U662/uRhBr/QXZrDQNJjPtghXqOig==}
     engines: {node: '>=24'}
     peerDependencies:
       vue: ^3.5.0
 
-  '@uilo/kit-tokens@0.1.4':
-    resolution: {integrity: sha512-2hRCWRYn05mOBCrt7GoZ1GtZubN05HcwTm+qBapRNfnD6fnjiT3ABGpzWOvjEUI25my4S4H1+WNjf+3qiGSuwg==, tarball: http://127.0.0.1:4873/@uilo/kit-tokens/-/kit-tokens-0.1.4.tgz}
+  '@uilo/kit-style@1.0.0':
+    resolution: {integrity: sha512-/im+t0nAOPJu0NCFx+W+YYiGmhoYTEjsGAnJcjMF8FDvEwpikFCamrKmOtRqrEkwfaQHPDrPSkP3AjG1y28YVw==}
     engines: {node: '>=24'}
 
-  '@uilo/kit-unit@0.1.2':
-    resolution: {integrity: sha512-Kc+MbLAyVAKCmc/jRewE6N3vaGx7x7hRnXAfB8v7lDlqdCgDQtLsErFvrzNhm2g4hsCH7qX/eQRs2dE3LNx9OA==, tarball: http://127.0.0.1:4873/@uilo/kit-unit/-/kit-unit-0.1.2.tgz}
+  '@uilo/kit-table@1.0.0':
+    resolution: {integrity: sha512-kHqgDnNWBGO02cpje5Fg4Q8qOfAcGWrMdj7wKTo0wRr//ey0bGQF6ai2oNTmOA9Ti1kVrC79K478pzrdqNp9hA==}
+    engines: {node: '>=24'}
+    peerDependencies:
+      vue: ^3.5.0
+
+  '@uilo/kit-tokens@1.0.0':
+    resolution: {integrity: sha512-TOv+SD+hIXt39cEUuHvLY4EY2JgHdVVFJ+1zQlLoWmhmJs4knFgCX+/S/E8u14uxb8APi8b4Ch4Ulzx/+XFg8A==}
     engines: {node: '>=24'}
 
-  '@ungap/structured-clone@1.4.0':
-    resolution: {integrity: sha512-1mEZtMKPM09vDmQt5y7YvmN2+DFTP7Tg0EWXdic8/C6VRnpb33e4ghisCIE3WZjsE2N8mf+QV1Zqh7ZFYLWInQ==}
+  '@uilo/kit-unit@1.0.0':
+    resolution: {integrity: sha512-U8Iq2uBn8yVQf8zuiQxzzxvbvE/pHP2pQgOmx4fnJZ3jLKPwc0VUq6iCDjh0QygNX57Rw5bep9tSt4HClGKSXw==}
+    engines: {node: '>=24'}
+
+  '@ungap/structured-clone@1.4.1':
+    resolution: {integrity: sha512-Xbfi8Fb8nlnv2fxnjYiTB2lBaeXxMK6v7n+mQsSAZ6F1I8GA8Bv5j01/rjIPswXU2tRL34ZdWBqMYDpGxPpNcA==}
 
   '@unrs/resolver-binding-android-arm-eabi@1.13.0':
     resolution: {integrity: sha512-60E5mvmIiW+i1E/HYeSX4iE4A8s9NJSGYPu7UM0DJght1c2tTkWwuyDyAwzsEXhKM/XbbndfnTiXdfrf27d2hw==}
@@ -915,61 +898,51 @@ packages:
     resolution: {integrity: sha512-Z/Rax87moZHsuvJ8awdfP+zrMlsCt3d7mggUPIiPe32KpeagimyzJWnZSMQoV67an9uVQghyh92Pc0VprITnYA==}
     cpu: [arm64]
     os: [linux]
-    libc: [glibc]
 
   '@unrs/resolver-binding-linux-arm64-musl@1.13.0':
     resolution: {integrity: sha512-oUzXz8hNvFLNEAag8lBKJe1euiV2dmGHAR+eQ5fNpsZO0F1K7IMRb4J6pqYsd7uLMRQNPiu5A1WKUJHbFLWbbw==}
     cpu: [arm64]
     os: [linux]
-    libc: [musl]
 
   '@unrs/resolver-binding-linux-loong64-gnu@1.13.0':
     resolution: {integrity: sha512-BxhGYvZBg0YrvNOeSEGR3eNklwXYy0mUJk7oeGJvZoQMKM68zYvbbf52+fQI3Le4X0fW276FTKIoTwjpMob80A==}
     cpu: [loong64]
     os: [linux]
-    libc: [glibc]
 
   '@unrs/resolver-binding-linux-loong64-musl@1.13.0':
     resolution: {integrity: sha512-nZcIuup9Ar3gAlqoZfX/KW6x83TMI11tLpCjldZG5M1KeY8qNUPNJJ71+sPvG8HMBpoh+ix1pAm5gkMFvcSAcQ==}
     cpu: [loong64]
     os: [linux]
-    libc: [musl]
 
   '@unrs/resolver-binding-linux-ppc64-gnu@1.13.0':
     resolution: {integrity: sha512-AG6AgdDrkRNjAPwD/cftFJGgZUWCiJX+E8vpYCDEnwFHLTHZ7ppBiU6/vyPPwrfjcPUPQCDbbxE/eZUXsx49jQ==}
     cpu: [ppc64]
     os: [linux]
-    libc: [glibc]
 
   '@unrs/resolver-binding-linux-riscv64-gnu@1.13.0':
     resolution: {integrity: sha512-6vOqYGcAmzpRWpUURWutzvpf1qJ6eOu5cfYObdtPJnzZ0+Kw4cw+ZkZJqIYEh8fPuTBwSYDL/FwlUhma1G/JVQ==}
     cpu: [riscv64]
     os: [linux]
-    libc: [glibc]
 
   '@unrs/resolver-binding-linux-riscv64-musl@1.13.0':
     resolution: {integrity: sha512-4HeIn0S2KVUowK0A+EweXrDvZ8CKHEfTtif0kx9vt3ORNsqcXNFFIFnHE0tizma3/Gt5OGrU2ovYNuj+D/bN4g==}
     cpu: [riscv64]
     os: [linux]
-    libc: [musl]
 
   '@unrs/resolver-binding-linux-s390x-gnu@1.13.0':
     resolution: {integrity: sha512-JfkvqY7NZbxyhexLE+g6Z8Hsx4utHOGaVazAVghPiBn8Upw2iERZPpKYnW1FBVU4WStv/BiIsoK/Muke0E7asA==}
     cpu: [s390x]
     os: [linux]
-    libc: [glibc]
 
   '@unrs/resolver-binding-linux-x64-gnu@1.13.0':
     resolution: {integrity: sha512-iwjLeVdZo/8v5OKAeRIC+4VQV045t1EPZr5B/AVLgUQ04IdtNthWzg6not2cNjZgH2gHpSf4fOXMmN83aLO1FA==}
     cpu: [x64]
     os: [linux]
-    libc: [glibc]
 
   '@unrs/resolver-binding-linux-x64-musl@1.13.0':
     resolution: {integrity: sha512-TOh1fqOjyq1OPoht3BDLd7Y+HeMJRwd5g2VNmCQclknEbjp4py5GFRmT4L/rOybF5Af8q0LT9zHs2WGkwlqtrw==}
     cpu: [x64]
     os: [linux]
-    libc: [musl]
 
   '@unrs/resolver-binding-openharmony-arm64@1.13.0':
     resolution: {integrity: sha512-3T2MNtF2dd1yjaXCVqrsi+/3VZeksEzU1hygPzqqkBLVVjn+2iJzXEkxxCKIVFrWnpmEbazeHJp/ruYD0RUVWA==}
@@ -1123,8 +1096,8 @@ packages:
     engines: {node: '>=0.4.0'}
     hasBin: true
 
-  ajv@6.15.0:
-    resolution: {integrity: sha512-fgFx7Hfoq60ytK2c7DhnF8jIvzYgOMxfugjLOSMHjLIPgenqa7S7oaagATUq99mV6IYvN2tRmC0wnTYX6iPbMw==}
+  ajv@6.15.1:
+    resolution: {integrity: sha512-mKs4JNcB+u0Oc33E0AWfBgLCy4SCWKhJHBgpwxem9SwAR4x7AOPWdz/3qhAOQdyNMDMgyE6TttQD7uacwzYj3w==}
 
   ajv@8.20.0:
     resolution: {integrity: sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA==}
@@ -1409,8 +1382,8 @@ packages:
     resolution: {integrity: sha512-KIN/nDJBQRcXw0MLVhZE9iQHmG68qAVIBg9CqmUYjmQIhgij9U5MFvrqkUL5FbtyyzZuOeOt0zdeRe4UY7ct+A==}
     engines: {node: '>= 0.4'}
 
-  electron-to-chromium@1.5.514:
-    resolution: {integrity: sha512-RXFaN3odEsS5dAlmZ2k3HJ506RnVpTNBDobgViNgEQ5oz2OFAgOvB1DNgbdz/uff65MD5ngGKF8s3m3anj9uSw==}
+  electron-to-chromium@1.5.515:
+    resolution: {integrity: sha512-WF3ablRiaduQgpJUG2CaaZE/mE9KoJJoe7vbcZ8SgxD1eo3iSEANlgo7UOl34qFxhsFjxq+/9AISR3ySEnrdqw==}
 
   emoji-regex-xs@1.0.0:
     resolution: {integrity: sha512-LRlerrMYoIDrT6jgpeZ2YYl/L8EulRTt5hQcYjy5AInh7HWXKimpqx68aknBFpGL2+/IcogTcaydJEgaTmOpDg==}
@@ -2102,15 +2075,15 @@ packages:
     resolution: {integrity: sha512-I9jwMn07Sy/IwOj3zVkVik2JTvgpaykDZEigL6Rx6N9LbMywwUSMtxET+7lVoDLLd3O3IXwJwvuuns8UB/HeAg==}
     engines: {node: '>=4'}
 
-  minimatch@11.0.21:
-    resolution: {integrity: sha512-MhIDAXkYLC3dd86HJ0tXjjwa1f0KqNG9God8K4clEF1RoSPN2ewMH9qbglXX2r/ik/S1ihBgFUWYVre2jwTpVg==}
+  minimatch@11.0.23:
+    resolution: {integrity: sha512-WHiydKyU5ZyO/Oyu3Cvgzx/P6Gxh8B7Gef9f+AprkOKVyFkCFuxPxvf1zCG1RUiQ1XkKINqazRCtpQSWgAm4Hw==}
     engines: {node: 20 || >=22}
 
   minimatch@3.1.5:
     resolution: {integrity: sha512-VgjWUsnnT6n+NUk6eZq77zeFdpW2LWDzP6zFGrCbHXiYNul5Dzqk2HHQ5uFH2DNW5Xbp8+jVzaeNt94ssEEl4w==}
 
-  minisearch@7.2.0:
-    resolution: {integrity: sha512-dqT2XBYUOZOiC5t2HRnwADjhNS2cecp9u+TJRiJ1Qp/f5qjkeT5APcGPjHw+bz89Ms8Jp+cG4AlE+QZ/QnDglg==}
+  minisearch@7.3.0:
+    resolution: {integrity: sha512-dFOn261UbRa6cNNnqBCclMQhxfsCKj1RoiYADll9z38mk0Usk791AASyc3iznUCXTmzRu7W0Gpd+tQJ6hlzKdQ==}
 
   mitt@3.0.1:
     resolution: {integrity: sha512-vKivATfr97l2/QBCYAkXYDbrIWPM2IIKEl7YPhjCvKlG3kE2gm+uBo6nEXK3M5/Ffh/FLpKExzOQ3JJoJGFKBw==}
@@ -2131,8 +2104,8 @@ packages:
   natural-compare@1.4.0:
     resolution: {integrity: sha512-OWND8ei3VtNC9h7V60qff3SVobHr996CTwgxubgyQYEpg290h9J0buyECNNJexkFm5sOajh5G116RYA1c8ZMSw==}
 
-  node-releases@2.0.70:
-    resolution: {integrity: sha512-y/7KPRPlbPTIQqq+nXYiP3FPcnKP/9jGrMDENgjy72T2S6XhtnSjry0wbQhi7h/CR5BuR5Q4gN7zURnq9BEWIA==}
+  node-releases@2.0.71:
+    resolution: {integrity: sha512-cStaBkGexA4a3nKGgUOEwSMTmRkRtj6KQGFAPpa/erYWTA72Hkc63mAP1pAC+TA96cdXdGbX5mKDojzdqRR1Kg==}
     engines: {node: '>=18'}
 
   normalize-package-data@2.5.0:
@@ -2303,11 +2276,6 @@ packages:
 
   prettier@3.10.3:
     resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
-    engines: {node: '>=14'}
-    hasBin: true
-
-  prettier@3.9.10:
-    resolution: {integrity: sha512-skGHTH1Yb9QvaTC4hWnRTzEYtCpApF0UMBPz+t/0ZPzP8ihefo/btKd+QA7pUE0fEwA1SbS/NmhyEcstdXOIdA==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -2713,8 +2681,8 @@ packages:
   unrs-resolver@1.13.0:
     resolution: {integrity: sha512-mcPQo9Vm6kXd84d/WqMiYBi2CcA57QHBX/ev5PoUEb8b2oQzUvJ6xYsfseQblnCncgnVmCZGWiFwK7KkS5JZJA==}
 
-  update-browserslist-db@1.4.0:
-    resolution: {integrity: sha512-WPJuOnjI9FWDct4fB+ej4Mz8opLaw5CDcZ2t44tFZ0vIQVYWzBhWR3mkixuUj/A7+vY4V9+ApOZ2YYLwdgq46w==}
+  update-browserslist-db@1.4.1:
+    resolution: {integrity: sha512-6wmRjs6dnDMdO/Lez70VsBVHFnnKnhH2klppmVds65i3Pf4U93jaxLp789FgG0lJcAdED7bvxPSK5HFDvbMlzQ==}
     hasBin: true
     peerDependencies:
       browserslist: '>= 4.21.0'
@@ -3210,7 +3178,7 @@ snapshots:
 
   '@eslint/eslintrc@3.3.7':
     dependencies:
-      ajv: 6.15.0
+      ajv: 6.15.1
       debug: 4.4.3
       espree: 10.4.0
       globals: 14.0.0
@@ -3279,7 +3247,7 @@ snapshots:
 
   '@iconify/types@2.0.0': {}
 
-  '@isaacs/nonrecursive-glob-match@1.1.9': {}
+  '@isaacs/nonrecursive-glob-match@1.1.11': {}
 
   '@jridgewell/resolve-uri@3.1.3': {}
 
@@ -3536,7 +3504,7 @@ snapshots:
       '@typescript-eslint/types': 8.77.0
       '@typescript-eslint/visitor-keys': 8.77.0
       debug: 4.4.3
-      minimatch: 11.0.21
+      minimatch: 11.0.23
       semver: 7.8.6
       tinyglobby: 0.2.17
       ts-api-utils: 2.5.0(typescript@6.0.3)
@@ -3562,10 +3530,10 @@ snapshots:
       '@typescript-eslint/types': 8.77.0
       eslint-visitor-keys: 5.0.1
 
-  '@uilo/cli-agents-md@0.4.3(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)':
+  '@uilo/cli-agents-md@1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)':
     dependencies:
-      '@uilo/cli-i18n': 0.1.0
-      '@uilo/config': 0.2.21(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
+      '@uilo/cli-i18n': 1.0.0
+      '@uilo/config': 1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
       commander: 12.1.0
     transitivePeerDependencies:
       - '@playwright/test'
@@ -3581,16 +3549,16 @@ snapshots:
       - vite
       - vitest
 
-  '@uilo/cli-ci@0.1.0':
+  '@uilo/cli-ci@1.0.0':
     dependencies:
-      '@uilo/cli-i18n': 0.1.0
+      '@uilo/cli-i18n': 1.0.0
       commander: 12.1.0
 
-  '@uilo/cli-i18n@0.1.0':
+  '@uilo/cli-i18n@1.0.0':
     dependencies:
-      '@uilo/i18n': 0.1.5
+      '@uilo/i18n': 1.0.0
 
-  '@uilo/config@0.2.21(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)':
+  '@uilo/config@1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)':
     dependencies:
       '@eslint/js': 9.39.5
       '@playwright/test': 1.66.1
@@ -3625,17 +3593,17 @@ snapshots:
       - tsrs
       - typescript
 
-  '@uilo/i18n@0.1.5':
+  '@uilo/i18n@1.0.0':
     dependencies:
       '@formatjs/icu-messageformat-parser': 2.11.4
       commander: 12.1.0
       intl-messageformat: 10.7.18
 
-  '@uilo/kit-checkbox@0.2.2(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)(vue@3.5.48(typescript@6.0.3))':
+  '@uilo/kit-checkbox@1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)(vue@3.5.48(typescript@6.0.3))':
     dependencies:
-      '@uilo/kit-config': 0.1.4(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)(vue@3.5.48(typescript@6.0.3))
-      '@uilo/kit-style': 0.1.2(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
-      '@uilo/kit-tokens': 0.1.4(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
+      '@uilo/kit-config': 1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)(vue@3.5.48(typescript@6.0.3))
+      '@uilo/kit-style': 1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
+      '@uilo/kit-tokens': 1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
       vue: 3.5.48(typescript@6.0.3)
     transitivePeerDependencies:
       - '@playwright/test'
@@ -3651,10 +3619,10 @@ snapshots:
       - vite
       - vitest
 
-  '@uilo/kit-clipboard@0.1.3(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)':
+  '@uilo/kit-clipboard@1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)':
     dependencies:
-      '@uilo/kit-style': 0.1.2(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
-      '@uilo/kit-tokens': 0.1.4(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
+      '@uilo/kit-style': 1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
+      '@uilo/kit-tokens': 1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
     transitivePeerDependencies:
       - '@playwright/test'
       - '@typescript-eslint/parser'
@@ -3669,11 +3637,11 @@ snapshots:
       - vite
       - vitest
 
-  '@uilo/kit-config@0.1.4(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)(vue@3.5.48(typescript@6.0.3))':
+  '@uilo/kit-config@1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)(vue@3.5.48(typescript@6.0.3))':
     dependencies:
-      '@uilo/kit-overlay': 0.1.3(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)(vue@3.5.48(typescript@6.0.3))
-      '@uilo/kit-style': 0.1.2(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
-      '@uilo/kit-tokens': 0.1.4(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
+      '@uilo/kit-overlay': 1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)(vue@3.5.48(typescript@6.0.3))
+      '@uilo/kit-style': 1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
+      '@uilo/kit-tokens': 1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
       vue: 3.5.48(typescript@6.0.3)
     transitivePeerDependencies:
       - '@playwright/test'
@@ -3689,12 +3657,12 @@ snapshots:
       - vite
       - vitest
 
-  '@uilo/kit-icon@0.2.2(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)(vue@3.5.48(typescript@6.0.3))':
+  '@uilo/kit-icon@1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)(vue@3.5.48(typescript@6.0.3))':
     dependencies:
-      '@uilo/kit-config': 0.1.4(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)(vue@3.5.48(typescript@6.0.3))
-      '@uilo/kit-style': 0.1.2(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
-      '@uilo/kit-tokens': 0.1.4(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
-      '@uilo/kit-unit': 0.1.2
+      '@uilo/kit-config': 1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)(vue@3.5.48(typescript@6.0.3))
+      '@uilo/kit-style': 1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
+      '@uilo/kit-tokens': 1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
+      '@uilo/kit-unit': 1.0.0
       vue: 3.5.48(typescript@6.0.3)
     transitivePeerDependencies:
       - '@playwright/test'
@@ -3710,10 +3678,10 @@ snapshots:
       - vite
       - vitest
 
-  '@uilo/kit-overlay@0.1.3(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)(vue@3.5.48(typescript@6.0.3))':
+  '@uilo/kit-overlay@1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)(vue@3.5.48(typescript@6.0.3))':
     dependencies:
-      '@uilo/kit-style': 0.1.2(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
-      '@uilo/kit-tokens': 0.1.4(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
+      '@uilo/kit-style': 1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
+      '@uilo/kit-tokens': 1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
       vue: 3.5.48(typescript@6.0.3)
     transitivePeerDependencies:
       - '@playwright/test'
@@ -3729,9 +3697,9 @@ snapshots:
       - vite
       - vitest
 
-  '@uilo/kit-style@0.1.2(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)':
+  '@uilo/kit-style@1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)':
     dependencies:
-      '@uilo/kit-tokens': 0.1.4(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
+      '@uilo/kit-tokens': 1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
     transitivePeerDependencies:
       - '@playwright/test'
       - '@typescript-eslint/parser'
@@ -3746,13 +3714,13 @@ snapshots:
       - vite
       - vitest
 
-  '@uilo/kit-table@0.2.2(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)(vue@3.5.48(typescript@6.0.3))':
+  '@uilo/kit-table@1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)(vue@3.5.48(typescript@6.0.3))':
     dependencies:
-      '@uilo/kit-checkbox': 0.2.2(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)(vue@3.5.48(typescript@6.0.3))
-      '@uilo/kit-config': 0.1.4(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)(vue@3.5.48(typescript@6.0.3))
-      '@uilo/kit-style': 0.1.2(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
-      '@uilo/kit-tokens': 0.1.4(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
-      '@uilo/kit-unit': 0.1.2
+      '@uilo/kit-checkbox': 1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)(vue@3.5.48(typescript@6.0.3))
+      '@uilo/kit-config': 1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)(vue@3.5.48(typescript@6.0.3))
+      '@uilo/kit-style': 1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
+      '@uilo/kit-tokens': 1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
+      '@uilo/kit-unit': 1.0.0
       vue: 3.5.48(typescript@6.0.3)
     transitivePeerDependencies:
       - '@playwright/test'
@@ -3768,9 +3736,9 @@ snapshots:
       - vite
       - vitest
 
-  '@uilo/kit-tokens@0.1.4(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)':
+  '@uilo/kit-tokens@1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)':
     dependencies:
-      '@uilo/config': 0.2.21(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
+      '@uilo/config': 1.0.0(@playwright/test@1.66.1)(@typescript-eslint/parser@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(@vitejs/plugin-vue@5.2.4(vite@5.4.21)(vue@3.5.48(typescript@6.0.3)))(typescript@6.0.3)(vite@5.4.21)(vitest@2.1.9)
     transitivePeerDependencies:
       - '@playwright/test'
       - '@typescript-eslint/parser'
@@ -3785,9 +3753,9 @@ snapshots:
       - vite
       - vitest
 
-  '@uilo/kit-unit@0.1.2': {}
+  '@uilo/kit-unit@1.0.0': {}
 
-  '@ungap/structured-clone@1.4.0': {}
+  '@ungap/structured-clone@1.4.1': {}
 
   '@unrs/resolver-binding-android-arm-eabi@1.13.0':
     optional: true
@@ -4002,7 +3970,7 @@ snapshots:
 
   acorn@8.19.2: {}
 
-  ajv@6.15.0:
+  ajv@6.15.1:
     dependencies:
       fast-deep-equal: 3.1.3
       fast-json-stable-stringify: 2.1.0
@@ -4099,9 +4067,9 @@ snapshots:
     dependencies:
       baseline-browser-mapping: 2.11.46
       caniuse-lite: 1.0.30001835
-      electron-to-chromium: 1.5.514
-      node-releases: 2.0.70
-      update-browserslist-db: 1.4.0(browserslist@4.30.0)
+      electron-to-chromium: 1.5.515
+      node-releases: 2.0.71
+      update-browserslist-db: 1.4.1(browserslist@4.30.0)
 
   builtin-modules@3.3.0: {}
 
@@ -4293,7 +4261,7 @@ snapshots:
       es-errors: 1.3.0
       gopd: 1.2.0
 
-  electron-to-chromium@1.5.514: {}
+  electron-to-chromium@1.5.515: {}
 
   emoji-regex-xs@1.0.0: {}
 
@@ -4454,7 +4422,7 @@ snapshots:
       eslint: 9.39.5
       eslint-import-context: 0.2.2(@typescript-eslint/utils@8.77.0(eslint@9.39.5)(typescript@6.0.3))(unrs-resolver@1.13.0)
       is-glob: 4.0.3
-      minimatch: 11.0.21
+      minimatch: 11.0.23
       semver: 7.8.6
       stable-hash-x: 0.2.0
       unrs-resolver: 1.13.0
@@ -4481,7 +4449,7 @@ snapshots:
       globals: 17.15.1
       jsx-ast-utils-x: 0.1.0
       lodash.merge: 4.6.2
-      minimatch: 11.0.21
+      minimatch: 11.0.23
       scslre: 0.3.0
       semver: 7.8.6
       ts-api-utils: 2.5.0(typescript@6.0.3)
@@ -4552,7 +4520,7 @@ snapshots:
       '@humanwhocodes/module-importer': 1.0.1
       '@humanwhocodes/retry': 0.4.3
       '@types/estree': 1.0.11
-      ajv: 6.15.0
+      ajv: 6.15.1
       chalk: 4.1.2
       cross-spawn: 7.1.2
       debug: 4.4.3
@@ -5067,7 +5035,7 @@ snapshots:
     dependencies:
       '@types/hast': 3.0.5
       '@types/mdast': 4.0.4
-      '@ungap/structured-clone': 1.4.0
+      '@ungap/structured-clone': 1.4.1
       devlop: 1.1.0
       micromark-util-sanitize-uri: 2.0.1
       trim-lines: 3.0.1
@@ -5105,16 +5073,16 @@ snapshots:
 
   min-indent@1.0.1: {}
 
-  minimatch@11.0.21:
+  minimatch@11.0.23:
     dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.1.9
+      '@isaacs/nonrecursive-glob-match': 1.1.11
       brace-expansion: 5.1.6
 
   minimatch@3.1.5:
     dependencies:
       brace-expansion: 1.1.22
 
-  minisearch@7.2.0: {}
+  minisearch@7.3.0: {}
 
   mitt@3.0.1: {}
 
@@ -5126,7 +5094,7 @@ snapshots:
 
   natural-compare@1.4.0: {}
 
-  node-releases@2.0.70: {}
+  node-releases@2.0.71: {}
 
   normalize-package-data@2.5.0:
     dependencies:
@@ -5277,8 +5245,6 @@ snapshots:
   prelude-ls@1.2.1: {}
 
   prettier@3.10.3: {}
-
-  prettier@3.9.10: {}
 
   property-information@7.2.0: {}
 
@@ -5829,7 +5795,7 @@ snapshots:
       '@unrs/resolver-binding-win32-ia32-msvc': 1.13.0
       '@unrs/resolver-binding-win32-x64-msvc': 1.13.0
 
-  update-browserslist-db@1.4.0(browserslist@4.30.0):
+  update-browserslist-db@1.4.1(browserslist@4.30.0):
     dependencies:
       browserslist: 4.30.0
       escalade: 3.2.0
@@ -5911,7 +5877,7 @@ snapshots:
       '@vueuse/integrations': 12.8.2(focus-trap@7.8.0)(typescript@6.0.3)
       focus-trap: 7.8.0
       mark.js: 8.11.1
-      minisearch: 7.2.0
+      minisearch: 7.3.0
       shiki: 2.5.0
       vite: 5.4.21
       vue: 3.5.48(typescript@6.0.3)

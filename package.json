@@ -1,7 +1,7 @@
 {
   "name": "@uilo/docs-theme",
-  "version": "0.1.13",
-  "description": "Uilo 文档站共享 VitePress 主题与通用文档组件",
+  "version": "1.0.0",
+  "description": "Shared VitePress theme and common documentation components for the Uilo docs site",
   "repository": {
     "type": "git",
     "url": "https://github.com/UiloOrg/docs-theme.git"
@@ -57,8 +57,8 @@
     "ci": "uilo-ci"
   },
   "devDependencies": {
-    "@uilo/cli-ci": "^0.1.0",
-    "@uilo/cli-agents-md": "^0.4.3",
+    "@uilo/cli-ci": "^1.0.0",
+    "@uilo/cli-agents-md": "^1.0.0",
     "eslint": "^9.17.0",
     "prettier": "^3.9.10",
     "vitepress": "^1.6.4"
@@ -69,14 +69,15 @@
   "packageManager": "pnpm@9.15.0",
   "prettier": "@uilo/config/prettier",
   "publishConfig": {
-    "access": "restricted"
+    "access": "public"
   },
   "dependencies": {
-    "@uilo/config": "^0.2.21",
-    "@uilo/kit-clipboard": "^0.1.3",
-    "@uilo/kit-icon": "^0.2.2",
-    "@uilo/kit-table": "^0.2.2",
-    "@uilo/kit-tokens": "^0.1.4",
+    "@uilo/config": "^1.0.0",
+    "@uilo/kit-clipboard": "^1.0.0",
+    "@uilo/kit-icon": "^1.0.0",
+    "@uilo/kit-table": "^1.0.0",
+    "@uilo/kit-tokens": "^1.0.0",
     "shiki": "^2.5.0"
-  }
+  },
+  "license": "MIT"
 }
