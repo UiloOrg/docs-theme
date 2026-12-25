@@ -1,6 +1,6 @@
 {
   "name": "@uilo/docs-theme",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Shared VitePress theme and common documentation components for the Uilo docs site",
   "repository": {
     "type": "git",
@@ -50,7 +50,6 @@
   "scripts": {
     "test": "node --test tests/*.test.mjs",
     "test:rules": "uilo-agents-md check",
-    "postinstall": "uilo-agents-md build",
     "lint": "eslint .",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
