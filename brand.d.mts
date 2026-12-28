@@ -30,4 +30,7 @@ export declare const docsSiteBrand: (siteId: DocSiteId | string, title?: string)
  * @param siteId 文档站标识。 @paramEn siteId Docs site identifier.
  * @param mode 颜色模式。 @paramEn mode Color mode.
  */
-export declare const docsSiteLogoUrl: (siteId: DocSiteId | string, mode?: 'light' | 'dark') => string;
+export declare const docsSiteLogoUrl: (
+  siteId: DocSiteId | string,
+  mode?: 'light' | 'dark',
+) => string;

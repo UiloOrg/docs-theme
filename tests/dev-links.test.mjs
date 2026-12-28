@@ -21,10 +21,7 @@ test('rewrites dev docs links to the current browser hostname', () => {
     rewriteDocsDevHref('http://10.174.38.188:5175/runtime/', '192.168.64.1'),
     'http://192.168.64.1:5175/runtime/',
   );
-  assert.equal(
-    rewriteDocsDevHref('http://127.0.0.1:6069/kit/', '::1'),
-    'http://[::1]:6069/kit/',
-  );
+  assert.equal(rewriteDocsDevHref('http://127.0.0.1:6069/kit/', '::1'), 'http://[::1]:6069/kit/');
 });
 
 test('rewrites production docs site links to the local dev ports', () => {
