@@ -53,7 +53,8 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "ci": "uilo-ci"
+    "ci": "uilo-ci",
+    "prepublishOnly": "pnpm test"
   },
   "devDependencies": {
     "@uilo/cli-ci": "^1.0.0",
