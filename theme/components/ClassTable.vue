@@ -110,7 +110,8 @@ const classes = computed(() => props.classes ?? []);
         {{ plainText(descriptionOf(item)) }}
       </p>
       <p v-if="deprecatedOf(item)" class="class-api__deprecated">
-        <strong>{{ labels.deprecated }}</strong>：{{ plainText(deprecatedOf(item)) }}
+        <strong>{{ labels.deprecated }}</strong
+        >：{{ plainText(deprecatedOf(item)) }}
       </p>
       <template v-if="item.params?.length">
         <h5>{{ labels.params }}</h5>
